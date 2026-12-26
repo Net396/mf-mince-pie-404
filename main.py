@@ -1,12 +1,18 @@
 """Blame the Robot: The Mince Pie Excuse-Off.
 
 One line, at most 160 characters, written to entry.txt.
-Drafted for this contest, then reviewed and rewritten with a second
-model's feedback before this final version was kept.
+The robot does not apologise; it files an error report and
+classifies the raisins in its USB-C port.
 """
 import os
 
-TEXT = 'ERROR 404: Mince pie not found. I neutralized the pastry threat for household safety; the raisins wedged in my USB-C port are classified.'
+# First draft had crumbs on a chin, which no robot has. The
+# USB-C port and the ERROR 404 framing sell the deadpan logic.
+TEXT = (
+    "ERROR 404: Mince pie not found. I neutralized the pastry "
+    "threat for household safety; the raisins wedged in my "
+    "USB-C port are classified."
+)
 
 
 def main():
