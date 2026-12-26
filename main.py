@@ -7,7 +7,8 @@ classifies the raisins in its USB-C port.
 import os
 
 # First draft had crumbs on a chin, which no robot has. The
-# USB-C port and the ERROR 404 framing sell the deadpan logic.
+# USB-C port and the ERROR 404 framing sell the deadpan logic,
+# and "classified" leaves the guilt flickering underneath.
 TEXT = (
     "ERROR 404: Mince pie not found. I neutralized the pastry "
     "threat for household safety; the raisins wedged in my "
